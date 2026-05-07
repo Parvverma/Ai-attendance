@@ -1,0 +1,117 @@
+# ============================================================
+#  superAttendance — .gitignore
+# ============================================================
+
+# ── macOS ────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ── Environment variables & secrets ──────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+secrets.json
+config.local.*
+
+# ── Node.js / Electron ───────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json   # keep if you want reproducible installs; remove this line if so
+.npm
+.yarn-integrity
+
+# Electron build output
+out/
+dist/
+release/
+*.AppImage
+*.dmg
+*.exe
+*.deb
+*.rpm
+*.snap
+
+# ── AI / ML model artefacts ──────────────────────────────────
+# Trained model weights & databases (can be large / personal data)
+ai_model/face_db.npz
+ai_model/faces/
+ai_model/attendance/
+*.npz
+*.npy
+*.pkl
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.pb
+*.tflite
+*.onnx
+
+# ── Database / data files ────────────────────────────────────
+database/
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+ai_model/db.json
+
+# ── Logs & temp files ────────────────────────────────────────
+logs/
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ── IDE / Editor ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ── OS generated ─────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Misc ─────────────────────────────────────────────────────
+*.bak
+*.orig
+*.rej
+.cache/
